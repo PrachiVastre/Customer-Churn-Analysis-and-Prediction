@@ -171,11 +171,12 @@ Interactive slicers allow users to filter and explore the dashboard.
 ## Repository Structure
 
 ```text
-Customer_Churn_Analysis/
+Customer_Churn_Analysis_and_Prediction/
 │
 ├── 01_Dataset/
 │   ├── Telco-Customer-Churn.csv
-│   └── Telco-Customer-Churn-Cleaned.csv
+│   ├── Telco-Customer-Churn-Cleaned.csv
+│   └── kaggle_link.txt
 │
 ├── 02_Python_EDA_ML_Streamlit/
 │   └── Customer_Churn_Analysis_Cleaned.ipynb
@@ -184,9 +185,13 @@ Customer_Churn_Analysis/
 │   └── Customer_Churn_Analysis_and_Prediction.pbix
 │
 ├── 04_Reports/
-│   └── Dashboard Screenshots
+│   ├── Page_1_Business_Overview.png
+│   ├── Page_2_Customer_Demographics.png
+│   ├── Page_3_Customer_Behaviour.png
+│   └── Page_4_Financial_Analysis.png
 │
 ├── README.md
+│
 └── requirements.txt
 ```
 
